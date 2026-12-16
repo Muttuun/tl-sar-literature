@@ -728,6 +728,17 @@
       "error_count": 0,
       "status": "success",
       "errors": []
+    },
+    {
+      "run_date": "2026-12-17",
+      "completed_at": "2026-12-17T02:38:16+08:00",
+      "candidate_count": 50,
+      "new_count": 0,
+      "duplicate_count": 50,
+      "total_count": 197,
+      "error_count": 0,
+      "status": "success",
+      "errors": []
     }
   ]
 }
