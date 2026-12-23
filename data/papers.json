@@ -615,7 +615,7 @@
         }
       ],
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "verified_status": "分享页导入；题录与摘要待独立核验"
     },
     {
@@ -662,7 +662,7 @@
         }
       ],
       "first_seen": "2026-10-21",
-      "last_seen": "2026-11-22",
+      "last_seen": "2026-12-23",
       "verified_status": "分享页导入；题录与摘要待独立核验"
     },
     {
@@ -743,7 +743,7 @@
       "doi": "https://doi.org/10.66856/ijme.2026.8.2.8036",
       "url": "https://doi.org/10.66856/ijme.2026.8.2.8036",
       "language": "en",
-      "abstract": "",
+      "abstract": "The transition toward a circular economy has become a strategic pathway for achieving sustainable development and resource efficiency. This study examines the impacts of digital infrastructure and logistics connectivity on circular economy efficiency across 63 Vietnamese provinces during the period 2015-2024. Circular Economy Efficiency (CEE) is measured using the Super-SBM model, while Digital Infrastructure (DI) and Logistics Connectivity (LC) indices are constructed through Principal Component Analysis (PCA). To account for spatial dependence and interprovincial interactions, the Spatial Durbin Model (SDM) is employed. The results show that digital infrastructure (β = 0.0028, p < 0.01) and logistics connectivity (β = 0.0019, p < 0.01) significantly improve circular economy efficiency. Furthermore, the interaction term between digital infrastructure and logistics connectivity is positive and statistically significant, indicating strong complementarities between the two factors. The findings also reveal significant positive spatial spillover effects, implying that improvements in digital and logistics infrastructure in one province can enhance circular economy efficiency in neighboring provinces. These results highlight the importance of integrating digital transformation and logistics development within a coordinated policy framework while strengthening regional cooperation to accelerate Vietnam’s transition toward a sustainable circular economy.",
       "keywords": [
         "Sustainable Supply Chain Management",
         "Global Politics and Economy",
@@ -756,7 +756,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -816,7 +816,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -986,7 +986,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-22",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -1013,7 +1013,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-22",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -1238,7 +1238,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-22",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -1509,7 +1509,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-22",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -1539,7 +1539,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-11-22",
-      "last_seen": "2026-11-22",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -1719,7 +1719,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -1795,7 +1795,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -1824,7 +1824,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -1881,7 +1881,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-22",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -1962,7 +1962,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -1992,6 +1992,34 @@
       "source": "OpenAlex",
       "first_seen": "2026-11-11",
       "last_seen": "2026-12-22",
+      "verified_status": "待核验"
+    },
+    {
+      "title": "Dynamic spatial panel data models with fixed effects: alternative approaches and application",
+      "authors": [
+        "Liyao Li",
+        "Xiaoyu Meng",
+        "Zhenlin Yang"
+      ],
+      "year": 2026,
+      "venue": "Spatial Economic Analysis",
+      "doi": "https://doi.org/10.1080/17421772.2026.2764896",
+      "url": "https://doi.org/10.1080/17421772.2026.2764896",
+      "language": "en",
+      "abstract": "We propose an alternative approach for estimating dynamic spatial panel data models with fixed effects by concentrating out the fixed effects and bias-correcting the conditional concentrated quasi-score functions. We also develop a corrected plug-in method for inference. The methods are robust to initial conditions, require no data transformation, and accommodate time-varying and non-normalised spatial weight matrices, higher-order spatial effects and heteroskedastic errors. We establish their theoretical properties and assess finite-sample performance through Monte Carlo simulations. An application to 1179 Chinese listed firms during 2015–2018 reveals significant dynamic and spatial interaction effects.",
+      "keywords": [
+        "Spatial and Panel Data Analysis",
+        "Regional Economic Trends and Sectoral Structure",
+        "Agglomeration and Urban Systems"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial panel data model"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -2129,7 +2157,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-22",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -2266,7 +2294,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-22",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -2352,7 +2380,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-11-18",
-      "last_seen": "2026-11-22",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -3068,7 +3096,7 @@
         }
       ],
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "verified_status": "分享页导入；题录与摘要待独立核验"
     },
     {
@@ -3125,7 +3153,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -3262,8 +3290,65 @@
         }
       ],
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "verified_status": "分享页导入；题录与摘要待独立核验"
+    },
+    {
+      "title": "Spatial panel data models with structural change",
+      "authors": [
+        "Luya Wang",
+        "Kunpeng Li"
+      ],
+      "year": 2025,
+      "venue": "Journal of Econometrics",
+      "doi": "https://doi.org/10.1016/j.jeconom.2025.106078",
+      "url": "https://doi.org/10.1016/j.jeconom.2025.106078",
+      "language": "en",
+      "abstract": "",
+      "keywords": [
+        "Spatial and Panel Data Analysis",
+        "Regional Economic Trends and Sectoral Structure",
+        "Agglomeration and Urban Systems"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial panel data model"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "verified_status": "待核验"
+    },
+    {
+      "title": "Spatial econometric modeling of socioeconomic vulnerability and flood impact: Towards a risk-layering approach in southern Malawi",
+      "authors": [
+        "Carolina Ferman Carral",
+        "Marija Bočkarjova",
+        "Marc J. C. Van den Homberg",
+        "Frank Badu Osei",
+        "Norman Kerle"
+      ],
+      "year": 2025,
+      "venue": "International Journal of Disaster Risk Reduction",
+      "doi": "https://doi.org/10.1016/j.ijdrr.2025.105433",
+      "url": "https://doi.org/10.1016/j.ijdrr.2025.105433",
+      "language": "en",
+      "abstract": "As climate-related disasters escalate, particularly in vulnerable communities in the Global South effective risk management strategies become necessary. The objective of this work was to examine the spatial dependencies between socioeconomic vulnerability and flood impacts in Southern Malawi, merging geospatial methods with econometric modeling. The analysis revealed significant spatial dependencies and spillover effects from data in the Unified Beneficiary Register, Malawi Census, and Rapid Damage Assessments from the 2020 and 2022 floods. Moran's I analysis emphasized the need to account for those spatial spillover effects . The spatial econometric framework, represented by a spatial lag variable in the Spatial Generalized Linear Model, captured these dependencies effectively. Expected associations emerged between flood impacts and socioeconomic indicators such as wealth, education, and household savings, suggesting that economically secure households are less vulnerable. However, unexpected correlations also appeared: food security was positively associated with flood impact, while disability occurrence showed a negative association. These findings challenge resilience assumptions and raise concerns about data accuracy and aftershock dynamics. Insights highlight the need for DRM strategies that incorporate exposure and socioeconomic indicators, along with improved data collection to ensure vulnerable groups are adequately represented. Despite challenges from data scarcity and spatial granularity, this study demonstrates the potential of Spatial Econometric Models to identify spatially interconnected vulnerabilities. The approach can be transferred to other contexts, but further research is needed to refine spatial resolutions and ensure actionable vulnerability characterizations. Integrating spatial dependencies into risk assessments highlights the need for spatially explicit policy interventions to strengthen resilience and advance risk-layering strategies.",
+      "keywords": [
+        "Flood Risk Assessment and Management",
+        "Disaster Management and Resilience",
+        "Earthquake and Disaster Impact Studies"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial econometrics transfer learning"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "verified_status": "待核验"
     },
     {
       "title": "Spatial autoregressive model for interval-valued data and applications",
@@ -3292,6 +3377,32 @@
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
       "last_seen": "2026-12-11",
+      "verified_status": "待核验"
+    },
+    {
+      "title": "Spatial Spillover Effects of Foreign Direct Investment Flows to Arab Countries Based on Static and Dynamic Spatial Panel Data Models: A Spatial Panel Modelling Study",
+      "authors": [
+        "Wael Saad Hsanein El-doakly"
+      ],
+      "year": 2025,
+      "venue": "المجلة العلمية للإقتصاد و التجارة",
+      "doi": "https://doi.org/10.21608/jsec.2025.442483",
+      "url": "https://doi.org/10.21608/jsec.2025.442483",
+      "language": "ar",
+      "abstract": "The dynamic panel model assumes that each observation unit is independent of each other. But sometimes this assumption is violated, so there are spatial effects in the model. As spatial autocorrelation is one of spatial analysis to identify patterns of relationship or correlation between locations. This method is very important to get information on the dispersal patterns characteristic of a region and linkages between locations. The link among location indicated by a spatial weight matrix. It describe the structure of neighboring and reflects the spatial influence. Selection weighting function is one determinant of the results of the spatial analysis. This study aimed to make modeling of foreign direct investment (FDI) in Arab countries using the Spatial Models during the period 2015-2024. The models used in this study are Spatial Auto Regressive (SAR), Spatial Error Models (SEM), Spatial Durbin Model (SDM), Dinamic Spatial Durbin Model (DSDM). The four models were evaluated using the Akaike Information Criterion (AIC),Bayesian Information Criterion(BIC), and Adj-R2. The results show that there is a spatial interaction in FDI attraction to the above mentioned region. At the same time, factors such as trade openness, market size, population growth, infrastructure and enterprise agglomeration affect FDI inflows in the short and long term. In particular, the trade openness of a country increases FDI inflows of that country and neighboring countries, and enterprise agglomeration of a country increases the FDI inflows of that country and in adjacent countries. Other results showed that (DSDM) was able to explain the diversity in models at 92.4%. Thus, the result of the study proved that (DSDM) is the best model for modelling dynamic FDI panel data in Arab countries during 2015-2024.",
+      "keywords": [
+        "Spatial and Panel Data Analysis",
+        "International Business and FDI",
+        "Agglomeration and Urban Systems"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial panel data model"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -3348,6 +3459,35 @@
       "source": "OpenAlex",
       "first_seen": "2026-11-18",
       "last_seen": "2026-11-20",
+      "verified_status": "待核验"
+    },
+    {
+      "title": "Shrinkage estimation of spatial panel data models with multiple structural breaks and a multifactor error structure",
+      "authors": [
+        "Siqi Dai",
+        "Yongmiao Hong",
+        "Haiqi Li",
+        "Chaowen Zheng"
+      ],
+      "year": 2025,
+      "venue": "Journal of Econometrics",
+      "doi": "https://doi.org/10.1016/j.jeconom.2025.106082",
+      "url": "https://doi.org/10.1016/j.jeconom.2025.106082",
+      "language": "en",
+      "abstract": "",
+      "keywords": [
+        "Spatial and Panel Data Analysis",
+        "Statistical Methods and Inference",
+        "Regional Economic Trends and Sectoral Structure"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial panel data model"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -3420,6 +3560,32 @@
       "source": "OpenAlex",
       "first_seen": "2026-11-10",
       "last_seen": "2026-11-11",
+      "verified_status": "待核验"
+    },
+    {
+      "title": "SDPDmod: An R Package for Spatial Dynamic Panel Data Modeling",
+      "authors": [
+        "Rozeta Simonovska"
+      ],
+      "year": 2025,
+      "venue": "Computational Economics",
+      "doi": "https://doi.org/10.1007/s10614-025-11056-2",
+      "url": "https://doi.org/10.1007/s10614-025-11056-2",
+      "language": "en",
+      "abstract": "",
+      "keywords": [
+        "Spatial and Panel Data Analysis",
+        "Data Analysis with R",
+        "Regional Economic Trends and Sectoral Structure"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial panel data model"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -3514,6 +3680,34 @@
       "source": "OpenAlex",
       "first_seen": "2026-11-18",
       "last_seen": "2026-11-20",
+      "verified_status": "待核验"
+    },
+    {
+      "title": "Panel Data Spatial Regression Approach for Modeling Poverty Data In Southern Sumatra",
+      "authors": [
+        "Muhammad Arib Alwansyah",
+        "Nurul Hidayati",
+        "Elisabeth Evelin Karuna"
+      ],
+      "year": 2025,
+      "venue": "Journal of Statistics and Data Science",
+      "doi": "https://doi.org/10.33369/jsds.v3i2.41288",
+      "url": "https://doi.org/10.33369/jsds.v3i2.41288",
+      "language": "en",
+      "abstract": "This research examines the use of spatial panel data regression approach to model poverty data in the Southern Sumatra region. The main objective of the study is to model poverty in the Southern Sumatra region using spatial panel data regression. Panel data from districts/cities in South Sumatra, Jambi, Lampung, Bengkulu, and Bangka Belitung during the 2015-2021 period were used in the analysis. The spatial panel models used in this study are panel SAR regression and panel SEM. The results show that the spatial panel data approach is better at explaining variations in poverty levels compared to non-spatial models. A significant spatial spillover effect was found, where the poverty level of an area is influenced by the conditions of its neighboring areas. The results of the analysis show that the best model to use in modeling the Poverty Percentage data in the Southern Sumatra region is the Spatial Autoregressive Fixed Effect (SAR-FE) model based on the smallest AIC and BIC values. Factors such as average years of schooling and life expectancy are proven to have a significant influence on the percentage of poverty in the SAR Fixed Effect model.",
+      "keywords": [
+        "Spatial and Panel Data Analysis",
+        "demographic modeling and climate adaptation",
+        "Regional Economic Trends and Sectoral Structure"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial panel data model"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -3665,7 +3859,61 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
+      "verified_status": "待核验"
+    },
+    {
+      "title": "Inflation cost of strategic goods export restriction: evidence from dynamic spatial panel data model",
+      "authors": [
+        "William W. Chow"
+      ],
+      "year": 2025,
+      "venue": "International Economics and Economic Policy",
+      "doi": "https://doi.org/10.1007/s10368-025-00694-4",
+      "url": "https://doi.org/10.1007/s10368-025-00694-4",
+      "language": "en",
+      "abstract": "",
+      "keywords": [
+        "Monetary Policy and Economic Impact",
+        "Market Dynamics and Volatility",
+        "Global trade and economics"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial panel data model"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "verified_status": "待核验"
+    },
+    {
+      "title": "Hybrid graph convolutional LSTM model for spatio-temporal air quality transfer learning",
+      "authors": [
+        "Sooraj Raj",
+        "J.T. Smith",
+        "Enda T. Hayes"
+      ],
+      "year": 2025,
+      "venue": "Air Quality, Atmosphere & Health",
+      "doi": "https://doi.org/10.1007/s11869-025-01713-8",
+      "url": "https://doi.org/10.1007/s11869-025-01713-8",
+      "language": "en",
+      "abstract": "The short-term air quality forecasting models serve as an early warning system for local agencies, aiding in preparing mitigation strategies against severe pollution episodes. This paper explores the application of Transfer Learning to enhance short-term air quality forecasting model accuracy when labelled data is limited or missing, as often occurs with newly installed monitoring stations or due to sensor malfunctions. These monitoring stations are typically installed in areas of high exposure, like roads or urban/industrial areas, due to recurrent peak episodes or to monitor background pollutant levels generally. Forecasts with greater reliability, even when there is limited historical data available due to the recent installation of the monitoring station for example, are expected to enable the swift implementation of proactive measures to prevent significant pollution episodes from happening. The proposed method leverages knowledge from spatially neighbouring air quality monitoring stations to achieve the multi-modal spatial-temporal transfer learning to the target station, exploring multivariate time series data available from neighbouring monitoring stations. This study employed historical air quality data from spatially adjacent monitoring stations identified in South Wales, UK. The study evaluates the predictive capabilities of four base models and their corresponding transfer learning variants for estimating NO2 and PM10 pollutant levels, which are the most difficult pollutants to meet objectives and limit values in the UK’s air quality strategy. The paper highlights the importance of capturing spatial patterns from different monitoring stations along with temporal trends when it comes to air quality prediction. Our experiments demonstrate that transfer learning models outperform models trained from scratch on air quality multivariate time series prediction problems in a low data environment. The proposed hybrid Graph Convolutional-LSTM model, making use of a novel Granger causality-based adjacency matrix for the new site, has significantly outperformed other baseline models in predicting pollutants, achieving notable improvements in prediction accuracy of approximately 8% for PM10 and 7% for NO2 values, as reflected in the RMSE values. It has also demonstrated the potential for data-efficient approaches in spatial transfer learning by reducing the need for large datasets by incorporating prior causal information.",
+      "keywords": [
+        "Air Quality Monitoring and Forecasting",
+        "Traffic Prediction and Management Techniques",
+        "Air Quality and Health Impacts"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial econometrics transfer learning"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -3695,6 +3943,33 @@
       "verified_status": "待核验"
     },
     {
+      "title": "Genuinely unbalanced spatial panel data models with fixed effects: M-estimation and inference with an application to FDI inflows",
+      "authors": [
+        "Xiaoyu Meng",
+        "Zhenlin Yang"
+      ],
+      "year": 2025,
+      "venue": "Econometric Reviews",
+      "doi": "https://doi.org/10.1080/07474938.2025.2597865",
+      "url": "https://doi.org/10.1080/07474938.2025.2597865",
+      "language": "en",
+      "abstract": "We consider spatial panel data models with genuine unbalancedness arising from the non-presence of some spatial units in certain time periods. General M-estimation methods are proposed for model estimation, which take into account the estimation of the incidental fixed effects parameters and allow for spatiotemporal heteroskedasticity and high-order time-varying spatial effects. Corrected plug-in methods are proposed for standard error estimation. The proposed estimation and inference methods are rigorously studied for their asymptotic properties and finite sample performance. An application to China’s provincial FDI inflows shows that properly accounting for genuine unbalancedness uncovers significant positive spatial spillovers that are masked when the data are artificially treated as balanced.",
+      "keywords": [
+        "Spatial and Panel Data Analysis",
+        "Regional Economic Trends and Sectoral Structure",
+        "demographic modeling and climate adaptation"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial panel data model"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "verified_status": "待核验"
+    },
+    {
       "title": "Extending spatial regression to the analysis of subsurface urban heat islands",
       "authors": [
         "Zhonghao Chu",
@@ -3719,6 +3994,63 @@
       "source": "OpenAlex",
       "first_seen": "2026-11-10",
       "last_seen": "2026-11-11",
+      "verified_status": "待核验"
+    },
+    {
+      "title": "Exploring the effects of ICT on urbanization in China: evidence from a provincial spatial panel data model",
+      "authors": [
+        "Di Wang",
+        "Zhaohui Sun",
+        "Renhao Yang",
+        "Qingyuan Yang"
+      ],
+      "year": 2025,
+      "venue": "Humanities and Social Sciences Communications",
+      "doi": "https://doi.org/10.1057/s41599-025-05693-z",
+      "url": "https://doi.org/10.1057/s41599-025-05693-z",
+      "language": "en",
+      "abstract": "The study investigates the intricate relationships between ICT and urbanization through the application of spatial panel data models. The analysis is based on data collected from 31 provincial cities in China over the period from 2012 to 2021. The emergence, diffusion, and influence of ICT exert dynamic and varied impacts on demographic, spatial, and economic aspects of urbanization. For estimation, a Spatial Durbin Model (SDM) is employed. The findings from the SDM indicate that ICT has both positive and negative effects on urbanization. Not all regions can swiftly reap the benefits of ICT, leading to an exacerbation of the digital divide and uneven development across regions. Nevertheless, less developed areas are actively seeking strategies to bridge the existing gap and leverage the advantages offered by ICT. Furthermore, the study reveals that the impacts of ICT on economic urbanization is significant. Key ICT indicators related to the ICT environment, application level, and achievement are crucial in driving urbanization development. The study serves as a valuable reference for policymakers assessing the multifaceted impacts of ICT on urbanization and formulating appropriate policies to enhance the positive effects of ICT.",
+      "keywords": [
+        "ICT Impact and Policies",
+        "Agglomeration and Urban Systems",
+        "Economic Growth and Development"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial panel data model"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "verified_status": "待核验"
+    },
+    {
+      "title": "Estimation of spatial panel data models with random effects using Laplace approximation methods",
+      "authors": [
+        "Yuheng Ling",
+        "Kaixuan Bai",
+        "Yueting Yang"
+      ],
+      "year": 2025,
+      "venue": "Spatial Economic Analysis",
+      "doi": "https://doi.org/10.1080/17421772.2025.2504503",
+      "url": "https://doi.org/10.1080/17421772.2025.2504503",
+      "language": "en",
+      "abstract": "This paper proposes using integrated nested Laplace approximations (INLAs), a full Bayesian approach, for estimating spatial panel data models with random effects. These models encompass Anselin’s model, Kapoor’s model and the generalised spatial random effects model. We show that a spatial autoregressive process in the error terms is a special case of Gaussian Markov random fields (GMRFs), thereby reducing computational costs. The computational benefit is further enhanced through the use of INLAs to compute the posterior marginals of model parameters. Finite sample properties of the INLA-GMRF approach are assessed through comprehensive Monte Carlo simulations. We also compare its computational efficiency with classic estimation methods. Finally, we demonstrate this approach with an empirical study on renewable energy production in China.",
+      "keywords": [
+        "Spatial and Panel Data Analysis",
+        "Statistical Methods and Bayesian Inference",
+        "demographic modeling and climate adaptation"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial panel data model"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -3834,6 +4166,33 @@
       "verified_status": "分享页导入；题录与摘要待独立核验"
     },
     {
+      "title": "Estimating Spatial Dynamic Panel Data Models with Unobserved Common Factors in Stata",
+      "authors": [
+        "Sebastian Kripfganz",
+        "Vasilis Sarafidis"
+      ],
+      "year": 2025,
+      "venue": "Journal of Statistical Software",
+      "doi": "https://doi.org/10.18637/jss.v113.i06",
+      "url": "https://doi.org/10.18637/jss.v113.i06",
+      "language": "en",
+      "abstract": "This article introduces the spxtivdfreg package in Stata, which implements a general instrumental variables (IV) approach for estimating dynamic spatial panel data models with unobserved common factors or interactive effects, when the number of both cross-sectional and time series observations is large. The estimator has been developed in a recent paper by Cui, Sarafidis, and Yamagata (2023). The underlying idea is to project out the common factors from exogenous covariates using principal components analysis, and to run IV regression in both of two stages, using defactored covariates (and their spatial counterparts) as instruments. The resulting two-stage IV estimator is valid for models with homogeneous slope coefficients, and has several advantages relative to existing popular approaches. In addition, the spxtivdfreg package allows estimation of short-run and long-run direct and indirect effects, as well as total effects, accounting for the cumulative effects over time and across space. Standard errors for such effects are computed using the Delta method. Last, the spxtivdfreg package allows for heterogeneous slope coefficients, as in Chen, Cui, Sarafidis, and Yamagata (2025). In particular, we construct a \"mean group\" IV estimator, which involves averaging first-step IV estimates of individual-specific slope coefficients.",
+      "keywords": [
+        "Spatial and Panel Data Analysis",
+        "demographic modeling and climate adaptation",
+        "Regional Economic Trends and Sectoral Structure"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial panel data model"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "verified_status": "待核验"
+    },
+    {
       "title": "Employing transfer learning for breast cancer detection using deep learning models",
       "authors": [
         "Frimpong Twum",
@@ -3861,6 +4220,62 @@
       "source": "OpenAlex",
       "first_seen": "2026-11-10",
       "last_seen": "2026-11-11",
+      "verified_status": "待核验"
+    },
+    {
+      "title": "Effects of E-Commerce on Export Trade: Spatial Panel Data Models for Regions of China",
+      "authors": [
+        "Elena Efimova",
+        "Yuzhu Shi",
+        "Djamilia F. Skripnuk"
+      ],
+      "year": 2025,
+      "venue": "Экономические и социальные перемены факты тенденции прогноз / Economic and social changes facts trends forecast",
+      "doi": "https://doi.org/10.15838/esc.2025.2.98.12",
+      "url": "https://doi.org/10.15838/esc.2025.2.98.12",
+      "language": "ru",
+      "abstract": "The primary goals of the paper are to examine the impact of e-commerce on export trade and to determine whether the level of e-commerce development has spatial spillover, siphoning, and threshold effects on export trade. The goals predetermined the choice of research methodology. This paper constructs the spatial lag model and threshold model based on the panel data of 31 China’s regions (provinces and other districts) from 2009 to 2022. The empirical results show a strong spatial autocorrelation and a robust spatial lag effect on the export trade in China. The improvement of the regional e-commerce level can directly promote the development of local export trade and has a significant positive spatial spillover effect, i.e., the improvement of the local e-commerce level can lead to the development of export trade in neighboring regions; there is no siphoning effect between provinces. According to the result of the threshold effect, there is a single-threshold effect of e-commerce on the impact of export trade, and the positive effect of different levels of e-commerce development on export trade is on an upward trend. The value of the research is a specific application of spatial regression modeling in empirical studies, and the findings provide insights for promoting the synergistic development of e-commerce and export trade.",
+      "keywords": [
+        "E-commerce and Technology Innovations",
+        "Global trade and economics",
+        "Regional Economic Trends and Sectoral Structure"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial panel data model"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "verified_status": "待核验"
+    },
+    {
+      "title": "Dynamic spatial panel data models with interactive fixed effects: M-estimation and inference under fixed or relatively small T",
+      "authors": [
+        "Liyao Li",
+        "Ke Miao",
+        "Zhenlin Yang"
+      ],
+      "year": 2025,
+      "venue": "Econometric Reviews",
+      "doi": "https://doi.org/10.1080/07474938.2025.2559790",
+      "url": "https://doi.org/10.1080/07474938.2025.2559790",
+      "language": "en",
+      "abstract": "We propose an M-estimation method for dynamic spatial panel data models with interactive fixed effects based on (relatively) short panels. Unbiased estimating functions are constructed by adjusting the concentrated conditional quasi scores, given the initial values and with the factor loadings being concentrated out, to account for the effects of conditioning and concentration. Solving the estimating equations gives the M-estimators of the common parameters and common factors. Under fixed T, n-consistency and joint asymptotic normality of the M-estimators are established. Under T = o(n), the M-estimators of the common parameters are shown to be nT-consistent and asymptotically normal. For inference, difficulty lies in the estimation of the variance-covariance (VC) matrix of the estimating functions. We decompose the estimating functions into a sum of n nearly uncorrelated terms, using their outer products with a covariance adjustment to obtain a consistent VC estimator under both fixed T and T = o(n). Monte Carlo results show that the proposed methods perform well in finite samples. We apply our methods to examine peer effects in firms’ innovation decisions, using data from publicly listed Chinese firms. The results reveal significant spillovers in R & D investment within industries and spatial correlations in unobserved shocks among geographically proximate firms.",
+      "keywords": [
+        "Spatial and Panel Data Analysis",
+        "Agglomeration and Urban Systems",
+        "Regional Economic Trends and Sectoral Structure"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial panel data model"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -3906,6 +4321,120 @@
       "verified_status": "分享页导入；题录与摘要待独立核验"
     },
     {
+      "title": "Does Fiscal Efficiency Affect Green Total Factor Productivity: Evidence Based on Spatial Panel Data Models",
+      "authors": [
+        "Lei Jiang",
+        "Yuan Chen",
+        "Yang Jiang",
+        "Bo Zhang"
+      ],
+      "year": 2025,
+      "venue": "Review of Development Economics",
+      "doi": "https://doi.org/10.1111/rode.13217",
+      "url": "https://doi.org/10.1111/rode.13217",
+      "language": "en",
+      "abstract": "This research aims to investigate whether fiscal efficiency promotes green total factor productivity (GTFP) in China. To this end, we used multi‐source data and adopted productivity index approaches to measure GTFP and fiscal efficiency scores of 284 Chinese cities and then applied a spatial econometric model to examine the impact of fiscal efficiency on GTFP. The main findings of this study are as follows: (1) Overall GTFP scores showed an N‐shaped trend during the sample period. Specifically, they first rose, then decreased, and finally went up. (2) The dynamic average fiscal efficiency scores of Chinese cities exhibited an upward trend with fluctuations. The spatial distribution of the fiscal efficiency scores of 284 cities showed that overall the eastern and central cities had the highest scores, followed by the western and northeastern cities. (3) The results of the spatial lag panel data model revealed that the spatially lagged term of GTFP was significantly positive, indicating that spatial spillovers of GTFP could not be ignored. Otherwise, it may lead to biased conclusions. It implies that improvements in the GTFP of neighboring cities contribute to promoting the GTFP growth of the own city. Moreover, the impact of fiscal efficiency on GTFP was verified to be significant and positive, indicating that fiscal efficiency improvement could significantly promote China's high‐quality development measured by GTFP. In addition, increases in urbanization level, economic level, education level, industrial structure, and innovation level had positive effects on GTFP, while there was a U‐shaped relationship between environmental regulation and GTFP. Last, several tailored policy recommendations were proposed.",
+      "keywords": [
+        "Energy, Environment, Economic Growth",
+        "Efficiency Analysis Using DEA",
+        "Regional Public Finance and Local Taxation"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial panel data model"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "verified_status": "待核验"
+    },
+    {
+      "title": "Detecting multiple rice diseases using transfer learning CNN method",
+      "authors": [
+        "James Bryan Tababa"
+      ],
+      "year": 2025,
+      "venue": "World Journal of Advanced Research and Reviews",
+      "doi": "https://doi.org/10.30574/wjarr.2025.26.1.1266",
+      "url": "https://doi.org/10.30574/wjarr.2025.26.1.1266",
+      "language": "en",
+      "abstract": "Detecting multiple rice diseases is critical for sustaining agricultural productivity and food security, particularly in rice- dependent nations like the Philippines. Traditional manual disease detection methods are time-consuming and prone to errors due to overlapping symptoms across diseases. This study leverages the ResNet50 convolutional neural network (CNN) architecture, known for its deep learning capabilities and efficient residual connections, to classify 14 rice diseases with remarkable accuracy. By incorporating transfer learning and image augmentation techniques, the model achieved a classification accuracy of 99%, outperforming other architectures like MobileNet and EfficientNet, which attained accuracies of 87% and 91%, respectively. The results highlight the efficacy of ResNet50 in handling complex datasets, particularly in distinguishing diseases with overlapping symptoms. This automated approach offers significant potential to improve disease management, reduce crop losses, and enhance agricultural sustainability in the Philippines and other rice-producing regions.",
+      "keywords": [
+        "Smart Agriculture and AI",
+        "Advanced Neural Network Applications",
+        "Industrial Vision Systems and Defect Detection"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial econometrics transfer learning"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "verified_status": "待核验"
+    },
+    {
+      "title": "Democracy, economic growth, and human development: a spatial econometric approach",
+      "authors": [
+        "Susanne Soretz",
+        "Ali Fagheh Majidi",
+        "Salaheddin Manochehri",
+        "Ramin Amani"
+      ],
+      "year": 2025,
+      "venue": "Future Business Journal",
+      "doi": "https://doi.org/10.1186/s43093-025-00678-5",
+      "url": "https://doi.org/10.1186/s43093-025-00678-5",
+      "language": "en",
+      "abstract": "Studying the factors that influence the Human Development Index has drawn considerable interest from many scholars recently. This research provides critical insights into the challenges and opportunities that societies face throughout the development process. This study aimed to investigate the impact of economic growth and democracy on the Human Development Index across 74 countries, utilizing spatial econometric techniques from 1995 to 2021. The findings of the present study demonstrate that economic growth has a positive and significant impact on human development. The results also show that the existence of spatial correlation and democracy has a positive and significant impact on the HDI by contributing to economic growth and improving per capita income.",
+      "keywords": [
+        "Economic Growth and Development",
+        "Economic Growth and Productivity",
+        "Culture, Economy, and Development Studies"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial econometrics transfer learning"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "verified_status": "待核验"
+    },
+    {
+      "title": "Computer Vision and Transfer Learning for Grading of Egyptian Cotton Fibres",
+      "authors": [
+        "Ahmed Mustafa Rady",
+        "Oliver J. Fisher",
+        "Aly A. A. El-Banna",
+        "Haitham H. Emasih",
+        "Nicholas James Watson"
+      ],
+      "year": 2025,
+      "venue": "AgriEngineering",
+      "doi": "https://doi.org/10.3390/agriengineering7050127",
+      "url": "https://doi.org/10.3390/agriengineering7050127",
+      "language": "en",
+      "abstract": "Egyptian cotton fibres have worldwide recognition due to their distinct quality and luxurious textile products known by the “Egyptian Cotton“ label. However, cotton fibre trading in Egypt still depends on human grading of cotton quality, which is resource-intensive and faces challenges in terms of subjectivity and expertise requirements. This study investigates colour vision and transfer learning to classify the grade of five long (Giza 86, Giza 90, and Giza 94) and extra-long (Giza 87 and Giza 96) staple cotton cultivars. Five Convolutional Neural networks (CNNs)—AlexNet, GoogleNet, SqueezeNet, VGG16, and VGG19—were fine-tuned, optimised, and tested on independent datasets. The highest classifications were 75.7%, 85.0%, 80.0%, 77.1%, and 90.0% for Giza 86, Giza 87, Giza 90, Giza 94, and Giza 96, respectively, with F1-Scores ranging from 51.9–100%, 66.7–100%, 42.9–100%, 40.0–100%, and 80.0–100%. Among the CNNs, AlexNet, GoogleNet, and VGG19 outperformed the others. Fused CNN models further improved classification accuracy by up to 7.2% for all cultivars except Giza 87. These results demonstrate the feasibility of developing a fast, low-cost, and low-skilled vision system that overcomes the inconsistencies and limitations of manual grading in the early stages of cotton fibre trading in Egypt.",
+      "keywords": [
+        "Smart Agriculture and AI",
+        "Industrial Vision Systems and Defect Detection",
+        "Advanced Neural Network Applications"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial econometrics transfer learning"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "verified_status": "待核验"
+    },
+    {
       "title": "Comparing the Effectiveness of Linear Spatial Regression and Neural Networks for Spatial Data Estimation",
       "authors": [
         "Jaufar Mousa Mohammed"
@@ -3929,6 +4458,33 @@
       "source": "OpenAlex",
       "first_seen": "2026-11-10",
       "last_seen": "2026-11-11",
+      "verified_status": "待核验"
+    },
+    {
+      "title": "Comparing econometric and machine learning models to fare evasion prediction",
+      "authors": [
+        "Benedetto Barabino",
+        "Roberto Ventura"
+      ],
+      "year": 2025,
+      "venue": "Transportation Research Interdisciplinary Perspectives",
+      "doi": "https://doi.org/10.1016/j.trip.2025.101636",
+      "url": "https://doi.org/10.1016/j.trip.2025.101636",
+      "language": "en",
+      "abstract": "Fare evasion poses a significant financial threat to Transit Agencies (TAs) and Public Transport Companies (PTCs) globally, especially within Proof-of-Payment Transit Systems (POP-TSs). Understanding and estimating fare evasion frequency is crucial for developing targeted countermeasures. Traditionally, Econometric Models (EMs) have been employed for this purpose, linking fare evasion frequency to specific predictors to assess their effects and significance. However, Machine Learning Models (MLMs) have recently emerged as promising tools, offering the potential for enhanced accuracy through complex data analysis. Despite their strengths, a comprehensive comparison between EMs and MLMs for predicting fare evasion frequency has been lacking in the literature. This study addresses this gap by developing, calibrating, and validating two alternative frequency estimation models—an EM based on a Generalised Linear Regression Model (GLRM) and an MLM based on an Artificial Neural Network Model (ANNM). Using 4,000- real-world records from an Italian mid-sized PTC, the models’ performances are quantitatively assessed through regression plots, error metrics, and fare evasion event ratios. The findings indicate that ANNM slightly outperforms GLRM on the considered dataset, showing a higher correlation coefficient, reduced margin of error, and a fare evasion event ratio closer to one. Moreover, the predictor effects were explored, an area where ANNM’s “black box” nature traditionally limits transparency. An overview of these effects shows that while both models identify similar key factors, each prioritises different aspects of fare evasion influences. These insights would help TAs/PTCs select models based on data, interpretability needs, and fare evasion patterns, supporting more effective, data-driven management strategies.",
+      "keywords": [
+        "Transportation Planning and Optimization",
+        "Traffic Prediction and Management Techniques",
+        "Human Mobility and Location-Based Analysis"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial econometrics transfer learning"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -4036,6 +4592,59 @@
       "verified_status": "分享页导入；题录与摘要待独立核验"
     },
     {
+      "title": "Capturing Inter and Intra Sectoral Productivity Spillovers in Industrial Filière: A System of Dynamic Spatial Panel Data Models",
+      "authors": [
+        "Silvia Emili",
+        "Federica Galli"
+      ],
+      "year": 2025,
+      "venue": "Journal of Regional Science",
+      "doi": "https://doi.org/10.1111/jors.12757",
+      "url": "https://doi.org/10.1111/jors.12757",
+      "language": "en",
+      "abstract": "Given the relevance of spatial and sectoral interactions in shaping the productivity performance of economic systems and filières, in this study, we suggest addressing both aspects by estimating a system of simultaneous dynamic spatial panel data models. This approach allows to consider how the production level of a specific sector is influenced by the performance of other interconnected sectors in the same area (cross‐sectoral spillovers) as well as the role of productivity spillovers originating from the same or other sectors in neighbouring territories (inter and intra sectoral spatial effects). The validity of the proposed approach is confirmed through the estimation of a simultaneous system for the production process of the Italian agribusiness filière. The results indicate the existence of meaningful inter‐dependences within and between sectors and territories that materialises in spillovers of different natures (input factors, internal and external features), offering valuable policy implications for the overall economic growth of the agriculture filière.",
+      "keywords": [
+        "Spatial and Panel Data Analysis",
+        "Regional Economic Trends and Sectoral Structure",
+        "Agglomeration and Urban Systems"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial panel data model"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "verified_status": "待核验"
+    },
+    {
+      "title": "Borrowed size and agglomeration shadows in Japan: a spatial econometric analysis of regional productivity",
+      "authors": [
+        "Akihiro Otsuka"
+      ],
+      "year": 2025,
+      "venue": "Asia-Pacific Journal of Regional Science",
+      "doi": "https://doi.org/10.1007/s41685-025-00398-2",
+      "url": "https://doi.org/10.1007/s41685-025-00398-2",
+      "language": "en",
+      "abstract": "",
+      "keywords": [
+        "Agglomeration and Urban Systems",
+        "Regional Economic Trends and Sectoral Structure",
+        "Spatial and Panel Data Analysis"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial econometrics transfer learning"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "verified_status": "待核验"
+    },
+    {
       "title": "Assessing Carbon Emissions’ Impact on Drought in China’s Arid Regions: Cross-Lagged and Spatial Models",
       "authors": [
         "Guangyu Zhai",
@@ -4060,6 +4669,35 @@
       "source": "OpenAlex",
       "first_seen": "2026-11-19",
       "last_seen": "2026-11-20",
+      "verified_status": "待核验"
+    },
+    {
+      "title": "Analysis of the influencing factors of the trade potential between countries along the ‘Belt and Road’ and China: a study based on spatial panel data model",
+      "authors": [
+        "Fengming Zhang",
+        "Yuzhu Tian",
+        "Lianne Lam",
+        "Zhibao Mian"
+      ],
+      "year": 2025,
+      "venue": "Enterprise Information Systems",
+      "doi": "https://doi.org/10.1080/17517575.2024.2448315",
+      "url": "https://doi.org/10.1080/17517575.2024.2448315",
+      "language": "en",
+      "abstract": "In 2013, China launched a cooperative initiative to build the “Silk Road Economic Belt” and the “21st Century Maritime Silk Road”. Based on the data of import and export trade between 57 countries along the “Belt and Road” and China from 2010 to 2021, this paper conducts research using the spatial Durbin model. The results show that the double fixed-effects model is optimal. The 57 countries along the “Belt and Road” have significant positive spatial spillover effects on trade with China, among which economic development, educational development, and transportation accessibility have significantly promoted trade between the countries along the “Belt and Road” and China.",
+      "keywords": [
+        "Belt and Road Initiative",
+        "Global trade and economics",
+        "Global Political and Economic Relations"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial panel data model"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -4225,6 +4863,35 @@
       "source": "OpenAlex",
       "first_seen": "2026-11-10",
       "last_seen": "2026-11-20",
+      "verified_status": "待核验"
+    },
+    {
+      "title": "A matrix exponential approach to spatial panel data models: An application to carbon emissions",
+      "authors": [
+        "Ye Yang",
+        "Osman Doğan",
+        "Süleyman Taşpınar",
+        "Anil Kumar Bera"
+      ],
+      "year": 2025,
+      "venue": "Econometrics and Statistics",
+      "doi": "https://doi.org/10.1016/j.ecosta.2025.06.001",
+      "url": "https://doi.org/10.1016/j.ecosta.2025.06.001",
+      "language": "en",
+      "abstract": "",
+      "keywords": [
+        "Spatial and Panel Data Analysis",
+        "Energy, Environment, Economic Growth",
+        "demographic modeling and climate adaptation"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial panel data model"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -4473,6 +5140,34 @@
       "verified_status": "待核验"
     },
     {
+      "title": "Transfer learning scenarios on deep learning for ultrasoundbased image segmentation",
+      "authors": [
+        "Didik Bani Unggul",
+        "Nur Iriawan",
+        "Heri Kuswanto"
+      ],
+      "year": 2024,
+      "venue": "IAES International Journal of Artificial Intelligence",
+      "doi": "https://doi.org/10.11591/ijai.v13.i3.pp3273-3282",
+      "url": "https://doi.org/10.11591/ijai.v13.i3.pp3273-3282",
+      "language": "en",
+      "abstract": "Deep learning coupled with transfer learning, which involves reusing a pretrained model's network structure and parameter values, offers a rapid and accurate solution for image segmentation. Differing approaches exist in updating transferred parameters during training. In some studies, parameters remain frozen or untrainable (referred to as TL-S1), while in others, they act as trainable initial values updated from the first iteration (TL-S2). We introduce a new state-of-the-art transfer learning scenario (TL-S3), where parameters initially remain unchanged and update only after a specified cutoff time. Our research focuses on comparing the performance of these scenarios, a dimension yet unexplored in the literature. We simulate on three architectures (Dense-UNet-121, Dense-UNet-169, and Dense-UNet-201) using an ultrasound-based dataset with the left ventricular wall as the region of interest. The results reveal that the TL-S3 consistently outperforms the previous state-of-the-art scenarios, i.e., TL-S1 and TL-S2, achieving correct classification ratios (CCR) above 0.99 during training with noticeable performance spikes post-cutoff. Notably, two out of three top-performing models in the validation data also originate from TL-S3. Finally, the best model is the Dense-UNet-121 with TL-S3 and a 20% cutoff. It achieves the highest CCR for training 0.9950, validation 0.9699, and testing data 0.9695, confirming its excellence.",
+      "keywords": [
+        "Medical Image Segmentation Techniques",
+        "Domain Adaptation and Few-Shot Learning",
+        "Advanced Neural Network Applications"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial econometrics transfer learning"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "verified_status": "待核验"
+    },
+    {
       "title": "Transfer Learning with Large-Scale Quantile Regression",
       "authors": [
         "Jun Jin",
@@ -4513,6 +5208,34 @@
       "first_seen": "2026-10-21",
       "last_seen": "2026-10-21",
       "verified_status": "分享页导入；题录与摘要待独立核验"
+    },
+    {
+      "title": "Transfer Learning for Bayesian Optimization on Heterogeneous Search Spaces",
+      "authors": [
+        "Fan, Zhou",
+        "Xinran Han",
+        "Zi Wang"
+      ],
+      "year": 2024,
+      "venue": "Transactions on machine learning research",
+      "doi": "https://doi.org/10.48550/arxiv.2309.16597",
+      "url": "https://doi.org/10.48550/arxiv.2309.16597",
+      "language": "en",
+      "abstract": "Bayesian optimization (BO) is a popular black-box function optimization method, which makes sequential decisions based on a Bayesian model, typically a Gaussian process (GP), of the function. To ensure the quality of the model, transfer learning approaches have been developed to automatically design GP priors by learning from observations on \"training\" functions. These training functions are typically required to have the same domain as the \"test\" function (black-box function to be optimized). In this paper, we introduce MPHD, a model pre-training method on heterogeneous domains, which uses a neural net mapping from domain-specific contexts to specifications of hierarchical GPs. MPHD can be seamlessly integrated with BO to transfer knowledge across heterogeneous search spaces. Our theoretical and empirical results demonstrate the validity of MPHD and its superior performance on challenging black-box function optimization tasks.",
+      "keywords": [
+        "Advanced Bandit Algorithms Research",
+        "Gaussian Processes and Bayesian Inference",
+        "Advanced Multi-Objective Optimization Algorithms"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial econometrics transfer learning"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "verified_status": "待核验"
     },
     {
       "title": "Threshold spatial autoregressive model",
@@ -4580,6 +5303,34 @@
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
       "last_seen": "2026-12-22",
+      "verified_status": "待核验"
+    },
+    {
+      "title": "The Impact of Green Finance and Financial Technology on Regional Green Energy Technological Innovation Based on the Dual Machine Learning and Spatial Econometric Models",
+      "authors": [
+        "Mingyue Xie",
+        "Suning Zhao",
+        "Kun Lv"
+      ],
+      "year": 2024,
+      "venue": "Energies",
+      "doi": "https://doi.org/10.3390/en17112521",
+      "url": "https://doi.org/10.3390/en17112521",
+      "language": "en",
+      "abstract": "Regional green energy technological innovation is an important means to alleviate economic–environmental contradictions. The purpose of this study was to explore the mechanisms of green finance, financial technology, and regional green energy technological innovation. In this study, we constructed dual machine learning models, spatial econometric models, and panel threshold effect models to investigate the effects of green finance and financial technology on regional green energy technological innovation, using panel data from 266 cities nationwide from 2009 to 2021. The research findings are as follows: (1) Both green finance and financial technology significantly promote regional green energy technological innovation. (2) Based on a spatial weight matrix embedded in economic geography, both green finance and financial technology generate positive spatial spillover effects on regional green energy technological innovation. (3) The interaction between green finance and financial technology significantly contributes to regional green energy technological innovation. Financial technology can strengthen the positive local and neighboring effects of green finance on regional green energy technological innovation. (4) Based on the threshold effect of financial technology, green finance cannot significantly promote regional green energy technological innovation when financial technology is in an underdeveloped stage. With the advancement of financial technology, green finance continues to have a positive impact on regional green energy technological innovation. Based on this analysis and our conclusions, we propose practical policy recommendations that can provide a more sustainable approach to green energy technology innovation.",
+      "keywords": [
+        "Sustainable Finance and Green Bonds",
+        "Energy, Environment, Economic Growth",
+        "Energy and Environmental Sustainability"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial econometrics transfer learning"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -4736,6 +5487,33 @@
       "verified_status": "待核验"
     },
     {
+      "title": "Potentials for Reducing Spatial Inequalities in Innovation: A Spatial Econometric Perspective",
+      "authors": [
+        "Theresa Bürscher",
+        "Thomas Scherngell"
+      ],
+      "year": 2024,
+      "venue": "Growth and Change",
+      "doi": "https://doi.org/10.1111/grow.70001",
+      "url": "https://doi.org/10.1111/grow.70001",
+      "language": "en",
+      "abstract": "This study explains disparities in regional innovation through specific features of regional knowledge bases, including recently discussed concepts such as, technological relatedness, knowledge complexity, and technological complementarity among neighboring regions and regions connected in R&D networks. We employ a spatial autoregressive panel model for 405 European regions to estimate the effects of these characteristics. While being connected to complementary regions and having a high region‐internal technological relatedness are conducive to regional innovation, knowledge complexity has no positive effect interestingly. In illustrative convergence scenarios, we demonstrate the potential of increasing relatedness and complementarity to reduce inequalities in Europe, pointing to important policy implications.",
+      "keywords": [
+        "Economic and Technological Innovation",
+        "Regional Development and Policy",
+        "Agglomeration and Urban Systems"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial econometrics transfer learning"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "verified_status": "待核验"
+    },
+    {
       "title": "Model Checking in Partially Linear Spatial Autoregressive Models",
       "authors": [
         "Zixin Yang",
@@ -4829,7 +5607,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "verified_status": "待核验"
     },
     {
@@ -6344,7 +7122,7 @@
       "verified_status": "待核验"
     }
   ],
-  "updated_at": "2026-12-22T23:32:37+08:00",
+  "updated_at": "2026-12-23T23:29:07+08:00",
   "imported_from": {
     "url": "https://chatgpt.com/share/6ad8c885-aa00-83ea-9ca9-5145830ee3ee",
     "title": "TL-SAR 每日文献追踪｜第 1 期",
