@@ -849,6 +849,17 @@
           "error": "HTTP Error 429: Too Many Requests"
         }
       ]
+    },
+    {
+      "run_date": "2026-12-24",
+      "completed_at": "2026-12-24T23:24:11+08:00",
+      "candidate_count": 50,
+      "new_count": 0,
+      "duplicate_count": 50,
+      "total_count": 225,
+      "error_count": 0,
+      "status": "success",
+      "errors": []
     }
   ]
 }
