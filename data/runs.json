@@ -904,6 +904,17 @@
       "error_count": 0,
       "status": "success",
       "errors": []
+    },
+    {
+      "run_date": "2026-12-30",
+      "completed_at": "2026-12-30T00:12:27+08:00",
+      "candidate_count": 50,
+      "new_count": 0,
+      "duplicate_count": 50,
+      "total_count": 226,
+      "error_count": 0,
+      "status": "success",
+      "errors": []
     }
   ]
 }
