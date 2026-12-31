@@ -446,7 +446,7 @@
         }
       ],
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "分享页导入；题录与摘要待独立核验"
     },
     {
@@ -493,7 +493,7 @@
         }
       ],
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "分享页导入；题录与摘要待独立核验"
     },
     {
@@ -615,7 +615,7 @@
         }
       ],
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "分享页导入；题录与摘要待独立核验"
     },
     {
@@ -816,7 +816,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-11-12",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -1041,7 +1041,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-12-28",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -1239,7 +1239,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -1326,7 +1326,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-12-13",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -1435,7 +1435,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -1484,7 +1484,7 @@
         }
       ],
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "分享页导入；题录与摘要待独立核验"
     },
     {
@@ -1852,7 +1852,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -1936,7 +1936,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -2412,6 +2412,34 @@
       "verified_status": "待核验"
     },
     {
+      "title": "Adaptive Moment Estimation of the Spatial Autoregressive Model Parameters",
+      "authors": [
+        "Michael Oduor Otieno",
+        "Adolphus Wagala",
+        "Gregory Kibet Kerich"
+      ],
+      "year": 2026,
+      "venue": "Asian Journal of Probability and Statistics",
+      "doi": "https://doi.org/10.9734/ajpas/2026/v28i10966",
+      "url": "https://doi.org/10.9734/ajpas/2026/v28i10966",
+      "language": "en",
+      "abstract": "Traditionally, estimation of the spatial autoregressive (SAR) model parameters has been done using the maximum likelihood estimation (MLE) technique. Several variants of the MLE technique, such as quasi-MLE (QMLE) and adjusted-QMLE, among others, have also been used. However, in the presence of large data sets, MLE has been found to be computationally costly due to the matrix inversion involved in maximizing the log-likelihood function. The adaptive moment (ADAM) estimation method is a viable alternative. It eliminates the cost of matrix inversion in the widely used MLE method. Moreover, it eliminates the need to store the whole data set since the gradients can be computed from every data point, or a batch of data points sampled from the whole data set. However, ADAM has been developed and widely used for independent data. This study seeks to design ADAM for use in a spatial data setting. ADAM is found to perform better than the standard MLE in large data setting since it has the least values of Akaike Information Criterion and higher values of the McFadden’s R-squared. It also converges faster than MLE and hence is most appropriate for large data sets.",
+      "keywords": [
+        "Spatial and Panel Data Analysis",
+        "Statistical and numerical algorithms",
+        "Stochastic Gradient Optimization Techniques"
+      ],
+      "method": "",
+      "novelty": "",
+      "matched_queries": [
+        "spatial autoregressive model"
+      ],
+      "source": "OpenAlex",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "verified_status": "待核验"
+    },
+    {
       "title": "A transfer learning-based hybrid deep- and machine-learning regression approach for predicting the postoperative pulmonary function",
       "authors": [
         "Wenfang Wang",
@@ -2498,7 +2526,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -3033,7 +3061,7 @@
         }
       ],
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "分享页导入；题录与摘要待独立核验"
     },
     {
@@ -3125,7 +3153,7 @@
         }
       ],
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "分享页导入；题录与摘要待独立核验"
     },
     {
@@ -3182,7 +3210,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-11-20",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -3211,7 +3239,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-11-07",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -3243,7 +3271,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-28",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -3319,7 +3347,7 @@
         }
       ],
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "分享页导入；题录与摘要待独立核验"
     },
     {
@@ -3406,7 +3434,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -3889,7 +3917,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -4618,7 +4646,7 @@
         }
       ],
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "分享页导入；题录与摘要待独立核验"
     },
     {
@@ -4864,7 +4892,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -5167,7 +5195,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-11-10",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -5333,7 +5361,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -5420,7 +5448,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -5457,7 +5485,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -5486,7 +5514,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -5514,7 +5542,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -5570,7 +5598,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -5667,7 +5695,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -5960,7 +5988,7 @@
         }
       ],
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "分享页导入；题录与摘要待独立核验"
     },
     {
@@ -6192,7 +6220,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -6220,7 +6248,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -6333,7 +6361,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -6362,7 +6390,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -6389,7 +6417,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -6417,7 +6445,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -6445,7 +6473,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -6513,7 +6541,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -6543,7 +6571,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -6572,7 +6600,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -6601,7 +6629,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -6745,7 +6773,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -6805,7 +6833,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -6863,7 +6891,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -6919,7 +6947,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -6948,7 +6976,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -6980,7 +7008,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -7008,7 +7036,7 @@
       ],
       "source": "OpenAlex",
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
       "verified_status": "待核验"
     },
     {
@@ -7153,7 +7181,7 @@
       "verified_status": "待核验"
     }
   ],
-  "updated_at": "2026-12-30T23:54:01+08:00",
+  "updated_at": "2026-12-31T23:57:41+08:00",
   "imported_from": {
     "url": "https://chatgpt.com/share/6ad8c885-aa00-83ea-9ca9-5145830ee3ee",
     "title": "TL-SAR 每日文献追踪｜第 1 期",
